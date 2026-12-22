@@ -52,3 +52,6 @@ Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.o
 
 == Natural Earth via world-atlas (map shapes) ==
 Public domain: https://www.naturalearthdata.com
+
+Sounds (Playgama version): music and effects composed for this game and played with the FluidR3 GM SoundFont,
+Copyright (c) 2000-2002, 2008 Frank Wen, MIT License. One interface click by Kenney (www.kenney.nl), CC0.
