@@ -120,3 +120,4 @@ body:has(#over.on) #toasts{top:calc(10px + env(safe-area-inset-top,0px))}
 @media(max-height:560px) and (orientation:landscape){.duo.m3 button{flex-direction:row;font-size:14px;gap:6px;padding:4px 5px 6px}.duo.m3 small{font-size:11.5px}.duo.m3 svg{width:22px;height:22px}.duo.m3 .bdg{width:21px;height:23px}.dd{gap:8px}.dd #shr{font-size:20px;padding:4px 10px 7px}.dd #shr svg{width:22px;height:22px}#teams .sq i{width:12px;height:12px;border-radius:3px}.dd p{font-size:14px}}
 .ddS h2 em{color:#fff}.ddS .hero h1{color:#ffd84a}
 #rnd{white-space:nowrap}@media(max-height:560px) and (orientation:landscape){.ddb.new:after{width:12px;height:12px;top:-4px;right:-4px;border-width:2px}}
+.row small.coin{white-space:nowrap;display:inline-block}.gain{flex-wrap:wrap}.gain .ad{flex:1 1 150px!important}#rule.acc strong{padding-top:.16em}
