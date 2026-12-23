@@ -1,6 +1,8 @@
 # Sand Flags Royale
 
-Run to the right flag before the floor turns to sand. 20 country balls, 1 winner.
+Run to the right flag before the floor turns to sand. Up to 50 country balls, 1 winner.
+
+Daily challenge, friend challenge by code, ranked mode, cup, monthly seasons, seasonal events and a video of your last match.
 
 **Play:** https://miniourse.github.io/sandflags/
 

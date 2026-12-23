@@ -1,5 +1,5 @@
 // Le jeu reste jouable hors ligne. À chaque nouvelle version, l'ancien cache est supprimé.
-const V = 'sf-my07zrhl', FILES = ['./', 'style.css?v=my07zrhl', 'game.js?v=my07zrhl', 'atlas.webp?v=my07zrhl', 'anton.woff2', 'manifest.webmanifest', 'icon-192.png', 'apple-touch-icon.png'];
+const V = 'sf-my0ao7at', FILES = ['./', 'style.css?v=my0ao7at', 'game.js?v=my0ao7at', 'atlas.webp?v=my0ao7at', 'anton.woff2', 'manifest.webmanifest', 'icon-192.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('sf-') && x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
