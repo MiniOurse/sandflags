@@ -23,11 +23,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-== Baloo 2, Lilita One (fonts) ==
-Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
-Copyright (c) 2011 Juan Montoreano, with Reserved Font Name "Lilita One"
-Licensed under the SIL Open Font License, Version 1.1: http://scripts.sil.org/OFL
+== meshoptimizer (decoder) and fflate ==
+The MIT License, same terms as above.
+Copyright (c) 2016-2026 Arseny Kapoulkine
+Copyright (c) 2023 Arjun Barrett
 
-== FluidR3 (instrument samples used to render the music) ==
-Copyright (c) 2000-2002, 2008 Frank Wen
-The MIT License
+== Saira Condensed (font) ==
+Copyright 2016 The Saira Project Authors (omnibus.type@gmail.com), with reserved font name "Saira".
+Licensed under the SIL Open Font License, Version 1.1: http://scripts.sil.org/OFL
